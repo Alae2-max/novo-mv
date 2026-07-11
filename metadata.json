@@ -1,0 +1,6 @@
+{
+  "name": "KaliOS Studio",
+  "description": "Create and build your own custom Linux distribution directly from the browser with a cyberpunk visual builder and integrated AI optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
